@@ -1,5 +1,5 @@
 # ------------------------------------------------------
-#  STUDENT MARKS MANAGEMENT SYSTEM  (Simple Version)
+#  STUDENT MARKS MANAGEMENT SYSTEM 
 #  Concepts used: List, Dictionary, Functions
 # ------------------------------------------------------
 
